@@ -1,0 +1,102 @@
+/* ── Main Content ── */
+.main-content {
+  padding: 20px 30px;
+}
+
+.my-gap {
+  margin-top: 20px;
+}
+
+/* ── Restaurant Grid ── */
+.restaurant-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+/* ── Restaurant Card ── */
+.restaurant-card {
+  background-color: #fff;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  overflow: hidden;
+  cursor: pointer;
+  transition: box-shadow 0.2s;
+}
+
+.restaurant-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* ── Card Image ── */
+.restaurant-image img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  display: block;
+}
+
+/* ── Card Details ── */
+.restaurant-details {
+  padding: 12px 15px 15px;
+}
+
+.restaurant-name {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+/* ── Rating ── */
+.restaurant-rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.rating {
+  font-size: 13px;
+  font-weight: bold;
+  color: #f5a623;
+}
+
+.rating i {
+  margin-right: 3px;
+}
+
+.rating-count {
+  font-size: 13px;
+  color: #888;
+}
+
+/* ── Order Button ── */
+.order-btn {
+  display: block;
+  width: 100%;
+  padding: 9px 0;
+  background-color: #e8420a;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.order-btn:hover {
+  background-color: #c43508;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .main-content {
+    padding: 15px;
+  }
+
+  .restaurant-grid {
+    grid-template-columns: 1fr;
+  }
+}
